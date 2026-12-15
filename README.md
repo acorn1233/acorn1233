@@ -1,5 +1,5 @@
 # Hii! My name is Joanne  
-## I'm a Computer Science and Engineering Major at the University of California, Irvine.
+**I'm a Computer Science and Engineering Major at the University of California, Irvine.**
 
 I am interested in both Computer Science and AI safety, and I'm currently exploring both of these areas through personal coding projects (some of which you can see here!) and learning about AI/ML systems. I'm also looking into hardware/engineering projects, and I update my tumblr blog (sometimes) on the side.
 
