@@ -1,4 +1,9 @@
-## Hi there 👋
+# Hii! My name is Joanne
+## I'm a Computer Science and Engineering Major at the University of California, Irvine.
+
+I am interested in both Computer Science and AI safety, and I'm currently exploring both of these areas through personal coding projects (some of which you can see here!) and learning about AI/ML systems. I'm also looking into hardware/engineering projects, and I update my tumblr blog (sometimes) on the side.
+
+**You can find me on [Linkedin](https://www.linkedin.com/in/joanne-z-huang/), send me an [email](joahua614@gmail.com), or check out my [Tumblr blog](https://www.tumblr.com/blog/qsplaylist). Thanks for stopping by!**
 
 <!--
 **acorn1233/acorn1233** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
